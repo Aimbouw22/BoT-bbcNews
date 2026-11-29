@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Man killed by falling tree as Storm Boelo leaves 160,000 properties without power",
-    "date": "2026-10-25T21:18:31.789368"
-  },
-  {
     "topic": "Storm Boelo leaves 90,000 without power as Met Office issues new wind warning",
     "date": "2026-10-26T14:00:32.545893"
   },
@@ -398,5 +394,9 @@
   {
     "topic": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
     "date": "2026-11-28T19:04:12.496054"
+  },
+  {
+    "topic": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+    "date": "2026-11-29T00:08:52.367871"
   }
 ]
